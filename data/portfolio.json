@@ -1,0 +1,126 @@
+{
+  "profile": {
+    "fullName": "Gabriel Belinski Salomão",
+    "displayName": "Gabriel",
+    "photo": {
+      "src": "/assets/profile.jpeg",
+      "alt": "Foto de Gabriel Belinski Salomão"
+    },
+    "role": "Engenharia & Análise de Dados",
+    "headline": "Transformo dados em",
+    "headlineHighlight": "decisões.",
+    "intro": "Profissional de dados. Construo pipelines de ETL, Data Lakes e dashboards que ajudam pessoas a decidir melhor.",
+    "about": [
+      "Trabalho na ponte entre engenharia e negócio: da extração de dados em bancos transacionais até o indicador na tela de quem decide.",
+      "Hoje atuo no projeto UNIDATA da UNICENTRO, ajudando a implantar o Data Lake institucional e as soluções de BI da universidade."
+    ],
+    "stats": [
+      { "value": "~30", "label": "KPIs mapeados", "key": "kpis"},
+      { "label": "experiências em dados", "key": "experience"},
+      { "value": "272h", "label": "de estágio em BI", "key": "estagio"}
+    ],
+    "email": "gabrielbelinski@hotmail.com",
+    "linkedin": "https://www.linkedin.com/in/gabrielbelinski",
+    "github": "https://github.com/gabrielbelinski",
+    "contactTitle": "Vamos construir algo com dados?",
+    "contactMessage": "Aberto a oportunidades e boas conversas sobre dados."
+  },
+  "skills": [
+    {
+      "title": "Engenharia de Dados",
+      "items": ["Python", "Apache Airflow", "dbt", "Embulk", "Dremio", "Data Lake", "SQL (PostgreSQL, Microsoft SQL Server)"]
+    },
+    {
+      "title": "BI & Análise",
+      "items": ["Metabase", "Dashboards", "KPIs", "Data Storytelling", "Análise de Dados"]
+    },
+    {
+      "title": "SQL na prática",
+      "items": ["CTEs", "Window Functions", "Subqueries", "Joins", "Agregações"]
+    }
+  ],
+  "experience": [
+    {
+      "role": "Bolsista — Profissional Graduado em TI",
+      "organization": "Universidade Estadual do Centro-Oeste (UNICENTRO)",
+      "period": "mar. 2026 — atual",
+      "location": "Guarapuava, PR · Presencial",
+      "description": "Projeto de extensão UNIDATA, vinculado à SETI/Paraná, focado na implantação de um Data Lake institucional e em soluções de BI.",
+      "highlights": [
+        "Mapeamento da localização dos dados nos bancos da universidade, base de conhecimento para cerca de 30 indicadores (KPIs).",
+        "Consultas SQL avançadas em bancos transacionais (CTEs, Window Functions, Subqueries, Joins e agregações) para ingestão no Data Lake.",
+        "Pipelines de ETL a partir de diversas fontes com Apache Airflow, dbt, Embulk e Dremio.",
+        "Dashboards no Metabase aplicando Data Storytelling para comunicar KPIs aos setores da instituição."
+      ]
+    },
+    {
+      "role": "Estagiário",
+      "organization": "Santa Maria",
+      "period": "set. 2025 — dez. 2025",
+      "location": "Guarapuava, PR · Presencial",
+      "description": "Estágio curricular obrigatório (272 horas) em Inteligência de Negócios/BI, Análise de Dados e Data Storytelling.",
+      "highlights": [
+        "Desenvolvimento de dashboards para monitoramento de KPIs e pontos de melhoria nos setores de Engenharia de Processos e PCP."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "level": "Bacharelado",
+      "period": "2023 — dez. 2025",
+      "title": "Ciência da Computação",
+      "institution": "Universidade Estadual do Centro-Oeste (UNICENTRO)",
+      "topics": ["Gestão de projetos", "Linux"],
+      "status" : "Concluído"
+    },
+    {
+      "level": "Pós-graduação Lato Sensu",
+      "period": "mar. 2026 — jul. 2026",
+      "title": "Business Intelligence, Big Data e Analytics — Ciência de Dados",
+      "institution": "Universidade de Passo Fundo",
+      "topics": ["ETL", "Inteligência de negócios (BI)"],
+      "status" : "Concluído"
+    },
+    {
+      "level": "Pós-graduação Lato Sensu",
+      "period": "ago. 2026 — atual",
+      "title": "MBA em Governança Corporativa, Digital e de Dados",
+      "institution": "GRAN",
+      "topics": ["Governança corporativa", "Gestão de projetos de software"],
+      "status" : "Em andamento"
+    },
+    {
+      "level": "Pós-graduação Lato Sensu",
+      "period": "ago. 2026 — atual",
+      "title": "Inteligência Artificial",
+      "institution": "GRAN",
+      "topics": ["Inteligência artificial", "Agentes de IA"],
+      "status" : "Em andamento"
+    }
+  ],
+  "projects": [],
+  "projectsEmptyMessage": "Em breve",
+  "projectsEmptyDescription": "Novos projetos de dados serão publicados aqui. Enquanto isso, acompanhe meu GitHub.",
+  "ui": {
+    "navigation": [
+      { "label": "Sobre", "target": "#sobre" },
+      { "label": "Habilidades", "target": "#habilidades" },
+      { "label": "Experiência", "target": "#experiencia" },
+      { "label": "Formação", "target": "#formacao" },
+      { "label": "Projetos", "target": "#projetos" }
+    ],
+    "contactButton": "Contato",
+    "heroProjectsButton": "Ver projetos",
+    "heroContactButton": "Fale comigo",
+    "aboutTitle": "Sobre mim",
+    "skillsTitle": "Habilidades",
+    "experienceTitle": "Experiência",
+    "educationTitle": "Formação acadêmica",
+    "projectsTitle": "Projetos",
+    "projectLinkLabel": "Ver projeto",
+    "projectsGithubButton": "Ver GitHub",
+    "contactEmailButton": "Enviar e-mail",
+    "linkedinButton": "LinkedIn",
+    "githubButton": "GitHub"
+  }
+}

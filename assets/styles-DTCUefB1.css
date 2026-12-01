@@ -1423,7 +1423,7 @@
     vertical-align: middle;
   }
   .font-display {
-    font-family: Sora, ui-sans-serif, system-ui, sans-serif;
+    font-family: 'SF Pro Display', Sora, ui-sans-serif, system-ui, sans-serif;
   }
   .font-mono {
     font-family: var(--font-mono);
